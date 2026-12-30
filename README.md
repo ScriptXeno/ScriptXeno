@@ -4,6 +4,7 @@ A blog about AI coding agents, self-hosted software and email tools, with the da
 
 ## Studies
 
+- [GitHub README stats not working: which cards are down, and the fixes](https://scriptxeno.github.io/posts/github-readme-stats-not-working/) ([data](https://github.com/ScriptXeno/github-profile-readmes))
 - [AGENTS.md vs CLAUDE.md: what 10,000 repos show](https://scriptxeno.github.io/posts/agents-md-vs-claude-md/) ([data and scripts](https://github.com/ScriptXeno/agent-files-study))
 - [Trending GitHub repos, fall 2026: 14 picks from 11,223 new projects](https://scriptxeno.github.io/posts/trending-github-repos-fall-2026/)
 - [Local LLM for coding: what runs on a laptop, tested](https://scriptxeno.github.io/posts/local-llm-for-coding-tested/)
